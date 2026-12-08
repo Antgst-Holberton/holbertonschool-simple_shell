@@ -2,7 +2,31 @@
 
 ## 📌 Description
 
-_No description detected._
+A minimal UNIX shell implemented in C as a team project at Holberton School. It reads commands from standard input, splits arguments, searches the PATH, creates child processes with `fork`, executes programs using `execve` and waits with `waitpid`.
+
+## Quick start
+
+Prerequisites: Git and GCC on Linux or WSL. The original course target is Ubuntu 20.04.
+
+```bash
+git clone https://github.com/Antgst-Holberton/holbertonschool-simple_shell.git
+cd holbertonschool-simple_shell
+gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o hsh
+printf 'echo Hello\n' | ./hsh
+```
+
+Expected output: `Hello`. Start an interactive session with `./hsh` and leave it with `exit` or Ctrl+D. The `env` built-in displays the current environment; avoid sharing its output if it contains secrets.
+
+## Scope and limitations
+
+- Interactive and non-interactive execution; command arguments and PATH lookup.
+- Built-ins: `exit` and `env`.
+- No shell pipes, redirections, quoting, globbing, history or job control. The pipe in the example above is provided by the calling shell, not by hsh.
+- See the [manual](man_1_simple_shell.1), [architecture flowchart](docs/Flowchart_simple_shell.png) and [contributors](AUTHORS).
+
+The compilation command follows the project specification; it has not been run during this documentation update.
+
+## Original learning material
 
 ---
 
@@ -97,7 +121,7 @@ At the end of this project, you are expected to be able to [explain to anyone](h
 
 ## ⚙️ Setup
 
-_No specific setup detected._
+See the Quick start above.
 
 ---
 
@@ -115,9 +139,9 @@ _No quiz detected in the exported HTML._
 
 **Files:**
 
-- [`README.md`](https://github.com/Antgst/holbertonschool-simple_shell/blob/main/README.md)
-- [`man_1_simple_shell`](https://github.com/Antgst/holbertonschool-simple_shell/blob/main/man_1_simple_shell)
-- [`AUTHORS`](https://github.com/Antgst/holbertonschool-simple_shell/blob/main/AUTHORS)
+- [`README.md`](README.md)
+- [`man_1_simple_shell`](man_1_simple_shell.1)
+- [`AUTHORS`](AUTHORS)
 
 **Repository:** `holbertonschool-simple_shell`
 
